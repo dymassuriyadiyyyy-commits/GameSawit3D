@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#173d25">
+<meta name="description" content="Sawit 3D Farming Simulator">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./assets/icon.png">
+<link rel="apple-touch-icon" href="./assets/icon.png">
+<link rel="stylesheet" href="./style.css">
+<title>Sawit 3D</title>
+</head>
+<body>
+
+<div id="game"></div>
+
+<div id="mainMenu" class="screen">
+  <div class="panel">
+    <div class="logo">🌴</div>
+    <h1>SAWIT <span>3D</span></h1>
+    <p>PALM OIL FARMING SIMULATOR</p>
+    <button id="startBtn">MULAI MAIN</button>
+    <button id="settingsBtn" class="secondary">PENGATURAN</button>
+    <a href="https://www.tiktok.com/@maszpxw1w1">
+      Dibuat oleh @maszpxw1w1
+    </a>
+  </div>
+</div>
+
+<div id="settingsMenu" class="screen hidden">
+  <div class="panel">
+    <h2>PENGATURAN</h2>
+
+    <label>Sound
+      <input type="checkbox" id="sound" checked>
+    </label>
+
+    <label>Musik
+      <input type="checkbox" id="music" checked>
+    </label>
+
+    <label>Volume
+      <input type="range" id="volume" min="0" max="100" value="65">
+    </label>
+
+    <label>Sensitivitas Kamera
+      <input type="range" id="sensitivity" min="30" max="150" value="80">
+    </label>
+
+    <label>Kualitas Grafik
+      <select id="quality">
+        <option value="high">High</option>
+        <option value="medium" selected>Medium</option>
+        <option value="low">Low</option>
+      </select>
+    </label>
+
+    <button id="backBtn">KEMBALI</button>
+  </div>
+</div>
+
+<div id="pauseMenu" class="screen hidden">
+  <div class="panel">
+    <h2>GAME DIJEDA</h2>
+    <button id="resumeBtn">LANJUTKAN</button>
+    <button id="homeBtn" class="secondary">MENU UTAMA</button>
+  </div>
+</div>
+
+<div id="hud" class="hidden">
+  <div class="top">
+    <b>🌴 SAWIT 3D</b>
+    <span>🧺 <span id="score">0</span></span>
+    <button id="pauseBtn">Ⅱ</button>
+  </div>
+
+  <div id="message">Selamat datang di perkebunan!</div>
+
+  <div class="controls">
+    <div class="joystick">
+      <button data-dir="up">▲</button>
+      <div>
+        <button data-dir="left">◀</button>
+        <button data-dir="down">▼</button>
+        <button data-dir="right">▶</button>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="jumpBtn">LOMPAT</button>
+      <button id="harvestBtn">PANEN</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="./game.js"></script>
+</body>
+</html>
